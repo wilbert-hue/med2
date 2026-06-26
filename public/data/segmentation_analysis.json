@@ -1,0 +1,87 @@
+{
+  "Global": {
+    "By Product / Device Type": {
+      "Drug-Device Combination Products": {
+        "Inhalers & nebulizers": {},
+        "Insulin pumps & auto-injectors": {},
+        "Pre-filled syringes & pen injectors": {},
+        "Sterile injectables": {},
+        "Topical/Transdermal patches": {},
+        "Other Drug-Device Combination Products": {}
+      },
+      "Medical Devices": {
+        "Surgical instruments": {},
+        "Orthopedic implants & prosthetics": {},
+        "Cardiovascular Devices": {},
+        "Respiratory Care Devices": {},
+        "Other Medical Devices": {}
+      },
+      "Diagnostics & Laboratory Devices/Equipment": {
+        "Imaging devices": {},
+        "In-vitro diagnostic (IVD) kits": {},
+        "Point-of-care diagnostic devices": {},
+        "Molecular diagnostics devices": {},
+        "Other Diagnostics & Laboratory Devices/Equipment": {}
+      },
+      "Other Product / Device Types": {}
+    },
+    "By Service Type": {
+      "Design & Development & Engineering Services": {},
+      "Contract manufacturing": {},
+      "Supply Chain Management": {},
+      "Quality & Regulations": {},
+      "Other Value-Added Services": {}
+    },
+    "By Device Class": {
+      "Class I": {},
+      "Class II": {},
+      "Class III": {}
+    },
+    "By Client / End-User": {
+      "Pharmaceutical companies": {},
+      "Biopharmaceutical & Biotech companies": {},
+      "Medical Device Companies": {},
+      "Other Client / End-Users": {}
+    },
+    "By Region": {
+      "North America": {
+        "U.S.": {},
+        "Canada": {}
+      },
+      "Europe": {
+        "U.K.": {},
+        "Germany": {},
+        "France": {},
+        "Italy": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      },
+      "Asia Pacific": {
+        "China": {},
+        "India": {},
+        "Japan": {},
+        "South Korea": {},
+        "ASEAN": {},
+        "Australia": {},
+        "Rest of Asia Pacific": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Mexico": {},
+        "Argentina": {},
+        "Rest of Latin America": {}
+      },
+      "Middle East": {
+        "GCC": {},
+        "Israel": {},
+        "Rest of Middle East": {}
+      },
+      "Africa": {
+        "North Africa": {},
+        "Central Africa": {},
+        "South Africa": {}
+      }
+    }
+  }
+}
